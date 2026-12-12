@@ -3,7 +3,6 @@ package main
 import (
 	"bytes"
 	"fmt"
-	"io"
 	"log"
 	"net/http"
 	"net/url"
@@ -61,24 +60,9 @@ func handleProxy(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
-	urlParam := r.URL.Query().Get("url")
-	if urlParam == "" {
-		http.Error(w, "Missing 'url' parameter", http.StatusBadRequest)
-		return
-	}
-
-	parsedURL, err := url.Parse(urlParam)
-	if err != nil || !parsedURL.IsAbs() {
-		http.Error(w, "Invalid 'url' parameter", http.StatusBadRequest)
-		return
-	}
-
-	// Restrict the scheme. Absolute is not enough: url.Parse happily accepts
-	// file:///etc/passwd and ftp://, and net/http would follow whatever it
-	// has a transport for. A calendar feed is fetched over HTTP or HTTPS and
-	// nothing else.
-	if parsedURL.Scheme != "http" && parsedURL.Scheme != "https" {
-		http.Error(w, "Invalid 'url' parameter: only http and https are supported", http.StatusBadRequest)
+	sourceURLs, problem := parseSourceURLs(r.URL.Query())
+	if problem != "" {
+		http.Error(w, problem, http.StatusBadRequest)
 		return
 	}
 
@@ -113,36 +97,13 @@ func handleProxy(w http.ResponseWriter, r *http.Request) {
 		toDate = &parsed
 	}
 
-	// Use http.Client with timeout to address gosec G107
-	client := &http.Client{
-		Timeout: 30 * time.Second,
-	}
-	// #nosec G704 -- fetching a caller-supplied URL is what this service is
-	// for; a proxy that only fetched a fixed address would not be a proxy.
-	// The request is constrained to what that job needs: the URL must be
-	// absolute and http/https (checked above), the client has a 30s timeout,
-	// and the response is parsed as iCalendar rather than returned raw.
-	// Anything further — an upstream allowlist, or refusing private address
-	// ranges — is a deployment decision, and this one runs behind a
-	// CiliumNetworkPolicy that already bounds where it may connect.
-	resp, err := client.Get(urlParam)
-	if err != nil || resp.StatusCode != http.StatusOK {
-		http.Error(w, "Failed to fetch iCal file", http.StatusInternalServerError)
-		return
-	}
-	defer func() {
-		if closeErr := resp.Body.Close(); closeErr != nil {
-			log.Printf("Error closing response body: %v", closeErr)
-		}
-	}()
-
-	icalData, err := io.ReadAll(resp.Body)
+	sources, err := fetchSources(sourceURLs)
 	if err != nil {
-		http.Error(w, "Failed to read iCal file content", http.StatusInternalServerError)
+		http.Error(w, "Failed to fetch iCal file: "+err.Error(), http.StatusInternalServerError)
 		return
 	}
 
-	fixedICal, err := ProcessICalData(icalData, fromDate, toDate, rewrite)
+	fixedICal, err := ProcessICalSources(sources, fromDate, toDate, rewrite)
 	if err != nil {
 		http.Error(w, "Failed to process iCal data: "+err.Error(), http.StatusBadRequest)
 		return
@@ -235,16 +196,35 @@ func rewriteSummaries(calendar *ics.Calendar, rewrite *SummaryRewrite) int {
 // ProcessICalData takes raw iCal data and returns a processed version with
 // optional date filtering and optional SUMMARY rewriting
 func ProcessICalData(icalData []byte, fromDate, toDate *time.Time, rewrite *SummaryRewrite) (string, error) {
-	if len(icalData) == 0 {
-		return "", fmt.Errorf("empty iCal data")
+	return ProcessICalSources([][]byte{icalData}, fromDate, toDate, rewrite)
+}
+
+// ProcessICalSources parses one or more iCal sources, merges them into one
+// calendar (see mergeCalendars) and then applies the same filtering, SUMMARY
+// rewriting and compliance fixes as for a single source.
+func ProcessICalSources(sources [][]byte, fromDate, toDate *time.Time, rewrite *SummaryRewrite) (string, error) {
+	if len(sources) == 0 {
+		return "", fmt.Errorf("no iCal sources")
 	}
 
-	log.Printf("Starting iCal processing for %d bytes of data", len(icalData))
+	calendars := make([]*ics.Calendar, 0, len(sources))
+	for i, icalData := range sources {
+		if len(icalData) == 0 {
+			return "", fmt.Errorf("empty iCal data")
+		}
 
-	calendar, err := ics.ParseCalendar(bytes.NewReader(icalData))
-	if err != nil {
-		return "", fmt.Errorf("invalid iCal format: %w", err)
+		log.Printf("Starting iCal processing for %d bytes of data (source %d of %d)", len(icalData), i+1, len(sources))
+
+		parsed, err := ics.ParseCalendar(bytes.NewReader(icalData))
+		if err != nil {
+			return "", fmt.Errorf("invalid iCal format: %w", err)
+		}
+		calendars = append(calendars, parsed)
 	}
+
+	// Merge before filtering: the date filter removes events by UID, so UIDs
+	// have to be unique across sources first.
+	calendar := mergeCalendars(calendars)
 
 	// Apply date filtering if specified
 	if fromDate != nil || toDate != nil {

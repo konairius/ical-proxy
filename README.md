@@ -83,6 +83,8 @@ Client Request                      Upstream Calendar
 | File | Purpose |
 |------|---------|
 | `server/main.go` | HTTP server, proxy handler, date filtering, request routing |
+| `server/sources.go` | `url` parameter validation and parallel fetching of the feeds |
+| `server/merge.go` | Merging several feeds into one calendar, UID collision handling |
 | `server/fixing.go` | RFC 5545 compliance fixes for calendars, events, alarms, and TODOs |
 | `server/validation.go` | Property value validators for CLASS, STATUS, TRANSP, and ACTION |
 | `server/main_test.go` | Test suite covering all endpoints, fixes, and edge cases |
@@ -157,7 +159,7 @@ Fetches an iCalendar feed from the specified URL, applies RFC 5545 compliance fi
 
 | Parameter | Required | Format | Description |
 |-----------|----------|--------|-------------|
-| `url` | Yes | Absolute URL | URL of the iCalendar feed to proxy |
+| `url` | Yes | Absolute `http`/`https` URL | URL of the iCalendar feed to proxy. May be given up to 5 times to merge several feeds into one calendar |
 | `from` | No | `YYYY-MM-DD` | Start date for event filtering (inclusive) |
 | `to` | No | `YYYY-MM-DD` | End date for event filtering (inclusive) |
 | `summary_match` | No | Regular expression | Matched against every event's `SUMMARY`. Max 512 characters |
@@ -177,6 +179,21 @@ curl "http://localhost:8080/proxy?url=https://example.com/waste.ics&summary_matc
 
 Patterns use [RE2](https://github.com/google/re2/wiki/Syntax), which matches in time linear to the input and has no catastrophic backtracking, so a caller-supplied expression cannot be used to stall the server. A rewrite that would leave `SUMMARY` empty is skipped and the original text kept — an untitled event is worse than a long title.
 
+**Merging several feeds:**
+
+Some publishers put each year into its own file, so a calendar subscribed to one of them runs dry every December until someone switches the URL. Giving `url` more than once merges the feeds into one calendar, so next year's file can be added before the old one runs out:
+
+```bash
+curl -G "http://localhost:8080/proxy" \
+  --data-urlencode "url=https://example.com/waste_2026.ics" \
+  --data-urlencode "url=https://example.com/waste_2027.ics"
+```
+
+- All feeds are fetched in parallel. If any of them fails, the request fails: serving part of the calendar would hide exactly the gap merging is meant to close.
+- Calendar-level properties (`PRODID`, `X-WR-CALNAME`, …) come from the first feed. A `VTIMEZONE` is included once per `TZID`.
+- Some publishers number UIDs per file, so the same UID names different events in different years. When a later feed reuses a UID for a different event, that feed's events with this UID get a new UID with a `-src<n>` suffix (`n` = position of the `url`). Master and overrides of a recurring event are renamed together. An event that repeats an earlier feed exactly (same UID, `RECURRENCE-ID` and `DTSTART`) is dropped.
+- Date filtering, SUMMARY rewriting and the RFC 5545 fixes apply to the merged calendar.
+
 **Response:**
 
 - **Content-Type:** `text/calendar`
@@ -187,11 +204,12 @@ Patterns use [RE2](https://github.com/google/re2/wiki/Syntax), which matches in 
 | Status | Condition |
 |--------|-----------|
 | 400 Bad Request | Missing `url` parameter |
-| 400 Bad Request | Invalid `url` (not absolute) |
+| 400 Bad Request | Invalid `url` (not absolute, or not `http`/`https`) |
+| 400 Bad Request | More than 5 `url` parameters |
 | 400 Bad Request | Invalid `from` or `to` date format |
 | 400 Bad Request | Empty or unparseable iCal data from upstream |
 | 405 Method Not Allowed | Non-GET request |
-| 500 Internal Server Error | Failed to fetch upstream iCal feed |
+| 500 Internal Server Error | Failed to fetch an upstream iCal feed (any one of several) |
 
 **Examples:**
 

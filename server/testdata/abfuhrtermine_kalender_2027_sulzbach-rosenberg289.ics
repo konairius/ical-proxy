@@ -1,0 +1,810 @@
+BEGIN:VCALENDAR
+PRODID:Landkreis Amberg-Sulzbach; https://www.amberg-sulzbach.de
+VERSION:2.0
+METHOD:Publish
+X-WR-CALNAME:Abfuhrtermine_Sulzbach-Rosenberg2892027
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:W. Europe Standard Time
+BEGIN:STANDARD
+DTSTART:16011028T030000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=10
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0000
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:16010325T020000
+RRULE:FREQ=YEARLY;BYDAY=-1SU;BYMONTH=3
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2201202521@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270109T060000Z
+DTEND;TZID="W. Europe Standard Time":20270109T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll  ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202522@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270122T060000Z
+DTEND;TZID="W. Europe Standard Time":20270122T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202523@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270205T060000Z
+DTEND;TZID="W. Europe Standard Time":20270205T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202524@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270219T060000Z
+DTEND;TZID="W. Europe Standard Time":20270219T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202525@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270305T060000Z
+DTEND;TZID="W. Europe Standard Time":20270305T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202526@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270319T060000Z
+DTEND;TZID="W. Europe Standard Time":20270319T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202527@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270403T060000Z
+DTEND;TZID="W. Europe Standard Time":20270403T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll  ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202528@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270416T060000Z
+DTEND;TZID="W. Europe Standard Time":20270416T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202529@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270430T060000Z
+DTEND;TZID="W. Europe Standard Time":20270430T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025210@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270514T060000Z
+DTEND;TZID="W. Europe Standard Time":20270514T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025211@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270529T060000Z
+DTEND;TZID="W. Europe Standard Time":20270529T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll  ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025212@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270611T060000Z
+DTEND;TZID="W. Europe Standard Time":20270611T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025213@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270625T060000Z
+DTEND;TZID="W. Europe Standard Time":20270625T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025214@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270709T060000Z
+DTEND;TZID="W. Europe Standard Time":20270709T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025215@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270723T060000Z
+DTEND;TZID="W. Europe Standard Time":20270723T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025216@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270806T060000Z
+DTEND;TZID="W. Europe Standard Time":20270806T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025217@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270820T060000Z
+DTEND;TZID="W. Europe Standard Time":20270820T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025218@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270903T060000Z
+DTEND;TZID="W. Europe Standard Time":20270903T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025219@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270917T060000Z
+DTEND;TZID="W. Europe Standard Time":20270917T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025220@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271001T060000Z
+DTEND;TZID="W. Europe Standard Time":20271001T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025221@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271015T060000Z
+DTEND;TZID="W. Europe Standard Time":20271015T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025222@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271029T060000Z
+DTEND;TZID="W. Europe Standard Time":20271029T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025223@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271112T060000Z
+DTEND;TZID="W. Europe Standard Time":20271112T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025224@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271126T060000Z
+DTEND;TZID="W. Europe Standard Time":20271126T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025225@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271210T060000Z
+DTEND;TZID="W. Europe Standard Time":20271210T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025226@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED;VALUE=DATE-TIME:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271224T060000Z
+DTEND;TZID="W. Europe Standard Time":20271224T070000Z
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP;VALUE=DATE-TIME:20261211T103431
+SUMMARY:Restmüll | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED;VALUE=DATE-TIME:20261211T103431
+PRIORITY:5
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202510@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270102T060000
+DTEND;TZID="W. Europe Standard Time":20270102T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202531@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270129T060000
+DTEND;TZID="W. Europe Standard Time":20270129T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202532@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270226T060000
+DTEND;TZID="W. Europe Standard Time":20270226T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202533@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270325T060000
+DTEND;TZID="W. Europe Standard Time":20270325T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier ! vorgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202534@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270423T060000
+DTEND;TZID="W. Europe Standard Time":20270423T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202535@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270522T060000
+DTEND;TZID="W. Europe Standard Time":20270522T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202536@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270618T060000
+DTEND;TZID="W. Europe Standard Time":20270618T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202537@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270716T060000
+DTEND;TZID="W. Europe Standard Time":20270716T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202538@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270813T060000
+DTEND;TZID="W. Europe Standard Time":20270813T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2201202539@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20270910T060000
+DTEND;TZID="W. Europe Standard Time":20270910T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025310@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271008T060000
+DTEND;TZID="W. Europe Standard Time":20271008T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025311@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271106T060000
+DTEND;TZID="W. Europe Standard Time":20271106T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier ! nachgefahren ! | Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025312@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271203T060000
+DTEND;TZID="W. Europe Standard Time":20271203T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:22012025313@amberg-sulzbach.de
+CLASS:PUBLIC
+CREATED:20261211T103431Z
+DESCRIPTION:Abfuhrkalender für die Gemeinde Sulzbach-Rosenberg, Südstraße. Alle Angaben ohne Gewähr (Stand: 01.12.2026). Weitere Informationen finden Sie unter www.amberg-sulzbach.de/abfallwirtschaft/ -> Abfuhrkalender
+DTSTART;TZID="W. Europe Standard Time":20271231T060000
+DTEND;TZID="W. Europe Standard Time":20271231T070000
+BEGIN:VALARM
+TRIGGER:-PT14H
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+LOCATION:Sulzbach-Rosenberg, Südstraße
+DTSTAMP:20261211T103431Z
+SUMMARY:Altpapier| Abfuhrkalender - Landkreis Amberg-Sulzbach
+URL;VALUE=URI:https://www.amberg-sulzbach.de/abfallwirtschaft/
+LAST-MODIFIED:20261211T103431Z
+PRIORITY:5
+SEQUENCE:0
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
